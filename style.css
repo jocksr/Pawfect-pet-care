@@ -1,0 +1,55 @@
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Top padding keeps navbar from smashing into page content. */
+body {
+    padding-top: 70px;
+    background-color: #f8f9fa;
+}
+
+/* Top portion right under Navigation. 
+   Padding ensures space on all sides. Centered text. */
+.hero-note {
+    background-color: #f8f9fa;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+/* Padding ensure space on top/bottom. None on L/R. */
+section {
+    padding: 4rem 0;
+}
+
+/* Fixed height for images in carousel. */
+.carousel-item img {
+    height: 500px;
+    object-fit: cover; /* Ensures image fills container, even if it needs cropping. Prevents distortion. */
+}
+
+/* Height forces all cards to be same size.
+   Object-Fit same. */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Positions caption for carousel. Looks more professional. */
+.carousel-caption {
+    left: 10%;
+    right: 10%;
+}
+
+/* Sets colors for accordion (FAQ) */
+.accordion-dark {
+    background-color: #212529;
+    color: #ffffff;
+}
+
+/* Footer styling. Background-color, text-color, padding, and text-align. */
+footer {
+    background-color: #212529;
+    color: #ffffff;
+    padding: 1.5rem 0;
+    text-align: center;
+}
